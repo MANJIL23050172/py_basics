@@ -8,4 +8,5 @@ person={
     "age":25,
     "hobbies":["reading","swimming","coding"],
 }
-print(person['hobbies'])
+print(person['hobbies']) 
+print("helo")
